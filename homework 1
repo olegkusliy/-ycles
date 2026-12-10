@@ -1,0 +1,24 @@
+import java.util.Scanner;
+
+public class Main
+{
+    public static void main(String[] args) {
+        
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter a number 4<n<16");
+        int input = sc.nextInt();
+   
+          
+         if (4 < input && input < 16 ) {
+           long factorial = 1;
+           for (int i = 1; i<= input; i++){
+               factorial = factorial * i;
+               System.out.println(input + "! = " + factorial);
+           }
+            } else {
+                System.out.println("Error");
+            }
+            
+             } 
+        
+        }
